@@ -29,3 +29,15 @@ Notes:
 - The owner's name and the dealer phone number are dropped during processing.
 - Service bulletins are only published up to December 2024; NHTSA has no 2025+ bulk file yet.
 - Complaint counts depend on how many of each model are on the road, so trends need normalising.
+
+## Answer key
+
+`python scripts/build_answer_key.py` links each Ford recall since 2000 to the owner complaints filed before it.
+Detectors are scored against this table. The method, results and a match-quality review are in
+[docs/answer-key.md](docs/answer-key.md).
+
+## Tests
+
+```
+python -m pytest tests
+```
